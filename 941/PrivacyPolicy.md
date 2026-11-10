@@ -1,33 +1,57 @@
 # 9:41 Privacy Policy
 
-Last updated: September 12, 2025
+Last updated: November 10, 2026
 
-9:41 does not collect, store, or share any personal data from users of the app.
+## Location and Passport
 
-Information We Do Not Collect
-- We do not collect names, email addresses, phone numbers, or any contact information.
-- We do not collect usage analytics or behavioral data.
-- We do not track your location.
-- We do not collect device identifiers for advertising or analytics purposes.
+When you grant location access, 9:41 uses your location to show nearby Apple locations and verify Passport check-ins. When you check in using your location, 9:41 saves the visit date and coordinates with the Passport stamp. 9:41 also stores manually added visits and any notes you save.
 
-Purchases and Subscriptions
-- Purchases and subscriptions are processed by Apple via the App Store. We do not receive your full payment information. Apple may provide us with non‑personal, aggregated signals necessary to validate your purchase (e.g., product identifiers and transaction status) so that the app can unlock purchased content.
+## Storage and iCloud
 
-Third‑Party Services
-- We do not use third‑party analytics, advertising SDKs, or data brokers.
+9:41 stores your Passport history, product collection, quiz progress and keynote card collection on your device. When iCloud syncing is available and enabled for 9:41, these records can sync through Apple’s private CloudKit database so they are available on your other devices signed in to the same Apple Account.
 
-Children’s Privacy
-- 9:41 does not knowingly collect any personal data from children. Because we do not collect data from any user, there is no personal information to store or share.
+You can change location permission in your device’s Settings and manage syncing and storage in your iCloud settings. Turning off location access stops future location use. It does not erase saved visits. Uninstalling 9:41 removes its local app data. iCloud copies may remain under your Apple Account until you remove them. Contact us if you need help managing or deleting your 9:41 data.
 
-Data Retention
-- Because we do not collect data, we do not retain data.
+## Purchases and subscriptions
 
-Your Choices
-- You can manage or cancel subscriptions in your App Store account settings.
+Apple processes purchases and subscriptions through the App Store. 9:41 uses StoreKit transaction and entitlement information to unlock purchased features and restore access. The developer does not receive your payment card details. You can manage subscriptions in your App Store account settings.
 
-Changes to This Policy
-- If we make material changes to this policy, we will update the date above and include the revised policy in the app and on our website.
+## Online content
 
+9:41 loads news, images, videos and wallpapers from Apple and other content providers. When your device connects to one of these providers, the provider receives information needed to serve the request, such as your IP address. Their privacy policies apply when you access their content or follow an external link. 9:41 does not use third-party advertising or analytics SDKs and does not use your location for advertising or tracking.
 
-Links
-- Terms of Use (Apple’s Standard EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+## Contact
+
+For questions or privacy requests, contact Baptiste Dajon at [baptiste.dajon.appstore@gmail.com](mailto:baptiste.dajon.appstore@gmail.com).
+
+[Apple’s Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
+
+---
+
+# Politique de confidentialité de 9:41
+
+Dernière mise à jour le 10 novembre 2026
+
+## Localisation et passeport
+
+Si vous autorisez l’accès à votre position, 9:41 l’utilise pour afficher les lieux Apple à proximité et vérifier vos visites dans le passeport. Lorsque vous validez une visite avec votre position, 9:41 enregistre la date et les coordonnées avec le tampon du passeport. 9:41 conserve aussi les visites ajoutées manuellement et les notes que vous enregistrez.
+
+## Stockage et iCloud
+
+9:41 conserve sur votre appareil votre historique du passeport, votre collection de produits, votre progression dans les quiz et votre collection de cartes de keynotes. Lorsque la synchronisation iCloud est disponible et activée pour 9:41, ces données peuvent être synchronisées dans votre base CloudKit privée pour être accessibles sur les autres appareils connectés au même compte Apple.
+
+Vous pouvez modifier l’autorisation de localisation dans les réglages de l’appareil et gérer la synchronisation et le stockage dans les réglages iCloud. Désactiver la localisation empêche son utilisation future. Les visites déjà enregistrées sont conservées. La désinstallation de 9:41 supprime les données locales de l’app. Les copies iCloud peuvent rester dans votre compte Apple jusqu’à leur suppression. Contactez-nous si vous avez besoin d’aide pour gérer ou supprimer vos données 9:41.
+
+## Achats et abonnements
+
+Apple traite les achats et les abonnements via l’App Store. 9:41 utilise les informations de transaction et de droits d’accès de StoreKit pour déverrouiller les fonctionnalités achetées et restaurer l’accès. Le développeur ne reçoit pas les coordonnées de votre carte bancaire. Vous pouvez gérer vos abonnements dans les réglages de votre compte App Store.
+
+## Contenu en ligne
+
+9:41 charge des actualités, des images, des vidéos et des fonds d’écran depuis Apple et d’autres fournisseurs. Lorsque votre appareil se connecte à un fournisseur, celui-ci reçoit les informations nécessaires pour répondre à la requête, comme votre adresse IP. Les politiques de confidentialité de ces fournisseurs s’appliquent lorsque vous consultez leurs contenus ou suivez un lien externe. 9:41 n’utilise aucun SDK tiers de publicité ou d’analyse et n’utilise pas votre position à des fins de publicité ou de suivi.
+
+## Contact
+
+Pour toute question ou demande liée à la confidentialité, contactez Baptiste Dajon à l’adresse [baptiste.dajon.appstore@gmail.com](mailto:baptiste.dajon.appstore@gmail.com).
+
+[Contrat de licence utilisateur final standard d’Apple](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
