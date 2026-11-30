@@ -1,10 +1,16 @@
 # 9:41 Privacy Policy
 
-Last updated: November 10, 2026
+Last updated: November 30, 2026
 
 ## Location and Passport
 
 When you grant location access, 9:41 uses your location to show nearby Apple locations and verify Passport check-ins. When you check in using your location, 9:41 saves the visit date and coordinates with the Passport stamp. 9:41 also stores manually added visits and any notes you save.
+
+## Photo-backed Passport visits
+
+When you choose a photo to add a past visit, 9:41 reads the original photo’s capture date, GPS coordinates, and camera metadata to match the visit to a store. The app can request the original from your own iCloud Photos library if it is unavailable locally. 9:41 processes the photo on your device and does not save the image or thumbnail in your Passport or send it to the developer.
+
+If you confirm the visit, your Passport stores the matched location, capture date and coordinates, the date you added the visit, the verification method version, and fingerprints of the image and its local Photos identifier to prevent duplicates. These records can sync through your private iCloud database. You can revoke Photos access in Settings. Contact us if you need help removing saved Passport data.
 
 ## Storage and iCloud
 
@@ -30,11 +36,17 @@ For questions or privacy requests, contact Baptiste Dajon at [baptiste.dajon.app
 
 # Politique de confidentialité de 9:41
 
-Dernière mise à jour le 10 novembre 2026
+Dernière mise à jour le 30 novembre 2026
 
 ## Localisation et passeport
 
 Si vous autorisez l’accès à votre position, 9:41 l’utilise pour afficher les lieux Apple à proximité et vérifier vos visites dans le passeport. Lorsque vous validez une visite avec votre position, 9:41 enregistre la date et les coordonnées avec le tampon du passeport. 9:41 conserve aussi les visites ajoutées manuellement et les notes que vous enregistrez.
+
+## Visites du passeport ajoutées à partir d’une photo
+
+Lorsque vous choisissez une photo pour ajouter une visite passée, 9:41 lit la date de prise de vue, les coordonnées GPS et les métadonnées de l’appareil photo pour associer la visite à un magasin. Si l’original est absent de l’appareil, l’app peut le récupérer dans votre propre photothèque iCloud. 9:41 traite la photo sur votre appareil et ne conserve ni l’image ni sa miniature dans le passeport. L’image n’est pas envoyée au développeur.
+
+Si vous confirmez la visite, le passeport enregistre le lieu associé, la date et les coordonnées de prise de vue, la date d’ajout de la visite, la version de la méthode de vérification et des empreintes de l’image et de son identifiant local dans Photos pour détecter les doublons. Ces données peuvent être synchronisées dans votre base iCloud privée. Vous pouvez retirer l’accès à Photos dans Réglages. Contactez-nous si vous avez besoin d’aide pour effacer les données du passeport.
 
 ## Stockage et iCloud
 
